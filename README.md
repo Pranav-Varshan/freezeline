@@ -1,5 +1,7 @@
 # FreezeLine
 
+**Top 3 Sustainability — HackPrinceton (900+ competitors)** | [Live Demo](https://freezeline.vercel.app)
+
 **House-by-house freeze plans for water utilities.** FreezeLine decides, for every home in a city, whether
 to drip a faucet during a hard freeze, which faucet, and who shouldn't, so the pipes most at risk are
 protected **and** water pressure stays above the 20 psi line where Texas requires a boil-water notice.
@@ -232,6 +234,7 @@ docs/               setup guides and project history
 ---
 
 ## Credits
+Built by Pranav Varshan, Danish Sanwarwala, Ritvik Agarwal, and Brandon Gaona.
 
 Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL). Basemap tiles ©
 [CARTO](https://carto.com/attributions). Weather from [Open-Meteo](https://open-meteo.com). Home-page
